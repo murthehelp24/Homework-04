@@ -1,0 +1,288 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(247, 247, 247);
+}
+
+.container {
+  width: 80%;
+  font-family: "Ubuntu", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: rgb(73, 73, 73);
+}
+
+header {
+  height: 40px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+header h4 {
+  font-size: 18px;
+}
+
+.head-left, .head-center, .login-sign, .login {
+  display: flex;
+}
+
+.head-left {
+  gap: 5px;
+  font-size: 24px;
+  p {
+    color: rgb(73, 73, 73);
+  }
+  i {
+    color: rgba(0, 220, 181);
+  }
+  h4 {
+    margin-top: 1px;
+    font-size: 24px;
+  }
+}
+
+.head-center {
+  gap: 50px;
+}
+
+.login-sign, .login {
+  gap: 20px;
+}
+.icon {
+  position: relative;
+}
+.icon i{
+  font-size: 20px;
+  margin: 0 15px;
+  color: rgb(187, 187, 187);
+}
+
+/* ติดตรงนี้*************** */
+.fa-cart-arrow-down::after {
+  content: '1';
+  position: absolute;
+  right: 10px;
+  bottom: 13px;
+  color: black;
+  font-size: 8px;
+  width: 14px;
+  height: 11px;
+  padding-top: 3px;
+  color: white;
+  border: 1px solid red;
+  background-color: red;
+  border-radius: 50%;
+}
+.login-line {
+  width: 1px;
+  height: 20px;
+  background-color: rgb(216, 216, 216);
+}
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(187, 187, 187);
+}
+
+h1 {
+  margin-top: 120px;
+}
+.box {
+  display: flex;
+  justify-content: space-between;
+}
+.content-left {
+  width: 50%;
+  height: 650px;
+}
+.google-docs {
+  width: 100%;
+  height: 325px;
+}
+
+.content-right {
+  width: 50%;
+}
+.google-slide {
+  width: 100%;
+  height: 325px;
+}
+.trash {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  color: rgba(0, 220, 181);
+  border: 1px solid rgba(0, 220, 181);
+  border-radius: 50%;
+  
+}
+.sheet {
+  padding: 30px;
+  width: 230px;
+  height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  /* background-color: aqua; */
+  border-radius: 20px;
+}
+
+.sheet i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 45px;
+  height: 45px;
+  color: rgba(130, 187, 250);  
+  border-radius: 10px;
+}
+
+.sheet h4 {
+  color: white;
+}
+.sheet p {
+  color: rgb(235, 235, 235);
+  margin-bottom: 20px;
+}
+.sheet1 {
+  background-color: rgba(33, 122, 255, 0.705);
+}
+.sheet2 {
+  background-color: rgba(238, 164, 82);
+}
+
+.sheet2 i {
+  color: rgba(238, 164, 82);
+}
+
+.google-docs {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.text-price {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+.text-price p, h2, select {
+  color:rgb(73, 73, 73);
+}
+.text-price p {
+  font-size: 20px;
+}
+.chanel {
+  display: flex;
+  align-items: center;
+  margin: 15px 0 30px 0;
+}
+.chanel > div {
+  width: 14px;
+  height: 14px;
+  margin-right: 10px;
+  background-color: rgba(0, 220, 181);
+  border-radius: 50%;
+}
+select {
+  display: inline;
+  font-size: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+
+.content-right {
+  height: 520px;
+  margin-left: 20px;
+  padding: 40px 30px;
+  border: 1px solid rgb(235, 235, 235);
+  border-radius: 10px; 
+}
+.order-info h2 {
+  font-size: 30px;
+}
+.subtotal , .input-code, .payment {
+  display: flex;
+  justify-content: space-between;
+}
+.subtotal {
+  margin-top: 40px;
+  font-size: 24px;
+  color: rgb(173, 173, 173);
+}
+.input-code {
+  margin-top: 40px;
+  i {
+    font-size: 20px;
+    margin: 10px;
+    color: rgba(0, 220, 181);
+  }
+  input {
+    padding-left: 10px;
+    width: 55%;
+    height: 45px;
+    border: 1px solid rgb(235, 235, 235);
+  }
+  button {
+    width: 32%;
+    border-radius: 15px;
+    border: 2px solid rgba(0, 220, 181);
+    color: rgba(0, 220, 181);
+    background-color: white;
+  }
+}
+.line2 {
+  margin: 40px 0 60px 0;
+  width: 100%;
+  height: 1px;
+  background-color: rgb(235, 235, 235);
+}
+.payment p {
+  margin-top: 20px;
+  font-size: 20px;
+  color: rgb(155, 155, 155);
+}
+.payment h2 {
+  font-size: 40px;
+  color: rgba(0, 220, 181);
+}
+.btn {
+  margin-top: 40px;
+  width: 100%;
+  height: 50px;
+  padding: 8px;
+  background-color: rgba(0, 220, 181);
+  border-radius: 20px;
+  border: none;
+  font-size: 18px;
+}
+.mycart {
+  margin-bottom: 30px;
+}
+
+@media (max-width: 1200px) {
+  .box {
+    display: flex;
+    flex-direction: column;
+  }
+  .content-right {
+    margin: 40px 0 ;
+  }
+}
+
